@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-19T11:28:20 IST" name="Suite" finished-at="2025-10-19T11:29:09 IST" duration-ms="48856">
+    <groups>
+      <group name="suite">
+        <method signature="NewCustomer.DeleteCustomer(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.NewCustomer@1a677343]" name="DeleteCustomer" class="Guru.Test.NewCustomer"/>
+        <method signature="logintest.logintest2(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.logintest@3d34d211]" name="logintest2" class="Guru.Test.logintest"/>
+        <method signature="logintest.logintest3(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:Guru.Test.logintest@3d34d211]" name="logintest3" class="Guru.Test.logintest"/>
+        <method signature="logintest.logintest4(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:Guru.Test.logintest@3d34d211]" name="logintest4" class="Guru.Test.logintest"/>
+      </group> <!-- suite -->
+      <group name="regression">
+        <method signature="NewCustomer.DeleteCustomer(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.NewCustomer@1a677343]" name="DeleteCustomer" class="Guru.Test.NewCustomer"/>
+        <method signature="logintest.logintest2(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.logintest@3d34d211]" name="logintest2" class="Guru.Test.logintest"/>
+        <method signature="logintest.logintest3(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:Guru.Test.logintest@3d34d211]" name="logintest3" class="Guru.Test.logintest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="NewCustomer.DeleteCustomer(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.NewCustomer@1a677343]" name="DeleteCustomer" class="Guru.Test.NewCustomer"/>
+        <method signature="logintest.logintest2(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.logintest@3d34d211]" name="logintest2" class="Guru.Test.logintest"/>
+        <method signature="logintest.logintest4(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:Guru.Test.logintest@3d34d211]" name="logintest4" class="Guru.Test.logintest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-10-19T11:28:20 IST" name="Test" finished-at="2025-10-19T11:29:09 IST" duration-ms="48856">
+      <class name="Guru.Test.logintest">
+        <test-method is-config="true" signature="Setup(org.testng.ITestContext)[pri:0, instance:Guru.Test.logintest@3d34d211]" started-at="2025-10-19T11:28:41 IST" name="Setup" finished-at="2025-10-19T11:28:49 IST" duration-ms="8011" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@51f18e31]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="logintest2(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.logintest@3d34d211]" started-at="2025-10-19T11:28:49 IST" name="logintest2" data-provider="Tc002data" finished-at="2025-10-19T11:28:49 IST" duration-ms="752" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mngr637nfg]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[gurudemo99]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[User or Password is not valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest2 -->
+        <test-method is-config="true" signature="Setup(org.testng.ITestContext)[pri:0, instance:Guru.Test.logintest@3d34d211]" started-at="2025-10-19T11:28:49 IST" name="Setup" finished-at="2025-10-19T11:28:59 IST" duration-ms="9127" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@51f18e31]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="logintest3(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:Guru.Test.logintest@3d34d211]" started-at="2025-10-19T11:28:59 IST" name="logintest3" data-provider="Tc003data" finished-at="2025-10-19T11:28:59 IST" duration-ms="746" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[guru99123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[yhUnApa]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[User or Password is not valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest3 -->
+        <test-method is-config="true" signature="Setup(org.testng.ITestContext)[pri:0, instance:Guru.Test.logintest@3d34d211]" started-at="2025-10-19T11:28:59 IST" name="Setup" finished-at="2025-10-19T11:29:08 IST" duration-ms="8195" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@51f18e31]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="logintest4(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:Guru.Test.logintest@3d34d211]" started-at="2025-10-19T11:29:08 IST" name="logintest4" data-provider="Tc004data" finished-at="2025-10-19T11:29:09 IST" duration-ms="924" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[guru1238]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ssggihus]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[User or Password is not valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest4 -->
+      </class> <!-- Guru.Test.logintest -->
+      <class name="Guru.Test.NewCustomer">
+        <test-method is-config="true" signature="Setup(org.testng.ITestContext)[pri:0, instance:Guru.Test.NewCustomer@1a677343]" started-at="2025-10-19T11:28:21 IST" name="Setup" finished-at="2025-10-19T11:28:29 IST" duration-ms="8559" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@51f18e31]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="DeleteCustomer(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:Guru.Test.NewCustomer@1a677343]" started-at="2025-10-19T11:28:29 IST" name="DeleteCustomer" data-provider="Tc007data" finished-at="2025-10-19T11:28:41 IST" duration-ms="11472" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mngr637977]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[yhUnApa]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[65566]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteCustomer -->
+      </class> <!-- Guru.Test.NewCustomer -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,25 @@
+
+<<EOF
+# Ignore Eclipse workspace files
+.metadata/
+.settings/
+.project
+.classpath
+
+# Ignore build outputs
+target/
+bin/
+out/
+
+# Ignore logs, temp, system files
+*.log
+*.tmp
+*.class
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+EOF
+
+
+gitignore
