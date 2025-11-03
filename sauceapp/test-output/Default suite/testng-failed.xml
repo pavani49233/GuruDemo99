@@ -5,12 +5,9 @@
     <classes>
       <class name="test.Logintest">
         <methods>
-          <include name="saucevalid_3" invocation-numbers="0"/>
-          <include name="saucevalid_4" invocation-numbers="0"/>
-          <include name="setup"/>
+          <include name="TearDown"/>
           <include name="saucevalid_1" invocation-numbers="0"/>
-          <include name="saucevalid_2" invocation-numbers="0"/>
-          <include name="tearDown"/>
+          <include name="SetUp"/>
         </methods>
       </class> <!-- test.Logintest -->
     </classes>

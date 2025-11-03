@@ -60,8 +60,10 @@ public class Basesetup {
 	
 	@AfterMethod(alwaysRun = true)
 	public void TearDown() {
-		threadlocaldri.get().close();
+		threadlocaldri.get().quit();
+	
 	}
+
 	
 	
 }

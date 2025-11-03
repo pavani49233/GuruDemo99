@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="logintest.Logintest">
+      <class name="logintest.sorting">
         <methods>
-          <include name="saucevalid_1" invocation-numbers="0"/>
           <include name="tearDown"/>
+          <include name="saucevalid"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- logintest.Logintest -->
+      </class> <!-- logintest.sorting -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

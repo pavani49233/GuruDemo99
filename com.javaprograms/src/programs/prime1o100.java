@@ -1,0 +1,23 @@
+package programs;
+
+public class prime1o100 {
+	public static void main(String[] args) {
+		int x=7;
+		int count=0;
+		for(int i=1;i<=x;i++) {
+			  if (x % i == 0) {
+	                count++;
+	            }
+;
+			}
+		
+		
+		if(count==2) {
+			System.out.println("prime");
+		}
+		else {
+			System.out.println("not");
+		}
+	}
+	}
+

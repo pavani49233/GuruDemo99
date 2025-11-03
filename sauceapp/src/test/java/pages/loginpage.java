@@ -1,10 +1,16 @@
 package pages;
 
 
+import java.time.Duration;
+
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.annotations.Listeners;
 
 import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.Status;
@@ -14,7 +20,7 @@ import utilities.Listerner;
 
 
 
-
+@Listeners({Listerner.class})
 public class loginpage {
 	
 	WebDriver dri;
@@ -61,6 +67,8 @@ help=new helpers(dri);
 		this.enterPassword(pwd);
 		test.log(Status.PASS, "eneterd username: "+user);
 		loginButtonClick();
+		WebDriverWait wait = new WebDriverWait(dri, Duration.ofSeconds(10));
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("user-name")));
 		test.log(Status.PASS, "clicked on submit button ");
 		int product= help.getProductCount();
 		test.log(Status.PASS, "get product "+product);
@@ -70,7 +78,7 @@ help=new helpers(dri);
        
 	}
 	
-	public void LoginWithInValidUsername(String user, String pwd,String msg) {
+	/*public void LoginWithInValidUsername(String user, String pwd,String msg) {
 	
 		ExtentTest test=Listerner.extentThreadLocal.get();
 		helpers help=new helpers(dri);
@@ -79,6 +87,8 @@ help=new helpers(dri);
 		this.enterPassword(pwd);
 		test.log(Status.PASS, "eneterd password: "+pwd);
 		loginButtonClick();
+		WebDriverWait wait = new WebDriverWait(dri, Duration.ofSeconds(10));
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("user-name")));
 		test.log(Status.PASS, "clicked on submit button ");
 		
 		 String errorText = help.getErrorText();
@@ -94,6 +104,8 @@ help=new helpers(dri);
 		test.log(Status.PASS, "eneterd username: "+user);
 		this.enterPassword(pwd);
 		test.log(Status.PASS, "eneterd password: "+pwd);
+		WebDriverWait wait = new WebDriverWait(dri, Duration.ofSeconds(10));
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("user-name")));
 		loginButtonClick();
 		test.log(Status.PASS, "clicked on submit button ");
 		 String errorText = help.getErrorText();
@@ -119,7 +131,7 @@ help=new helpers(dri);
 
 		
 	}
-
+*/
 
 
 }

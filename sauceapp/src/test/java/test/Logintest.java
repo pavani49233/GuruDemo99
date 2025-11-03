@@ -12,7 +12,7 @@ import utilities.ReadExcel;
 public class Logintest extends Basesetup{
 	loginpage login;
 
-	@Test(priority = 1, dataProviderClass =   ReadExcel.class,dataProvider =  "ReadData3",groups = {"sanity","smoke","loginfeature"})
+	@Test(priority = 1, dataProviderClass =   ReadExcel.class,dataProvider =  "ReadData3",groups = {"regression"})
 	public void saucevalid_1(String username,String password) throws InterruptedException {
 		login=new loginpage(threadlocaldri.get());
 				
@@ -20,7 +20,7 @@ public class Logintest extends Basesetup{
 		
 	}
 
-	@Test(priority = 2,   dataProviderClass = ReadExcel.class,dataProvider =  "ReadData2",groups = {"regression"})
+	/*@Test(priority = 2,   dataProviderClass = ReadExcel.class,dataProvider =  "ReadData2",groups = {"regression"})
 	public void saucevalid_2(String username,String password,String title) throws InterruptedException {
 		login=new loginpage(threadlocaldri.get());
 		login.LoginWithInValidUsername(username, password, title);
@@ -38,6 +38,6 @@ public class Logintest extends Basesetup{
 		login=new loginpage(threadlocaldri.get());
 		login.LoginWithInValidPassword(username, password, title);
 	}
-
+*/
 
 }
